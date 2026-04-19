@@ -1,0 +1,23 @@
+@EndUserText.label : 'Sales Order'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zsales_order {
+
+  key client      : abap.clnt not null;
+  key order_id    : abap.numc(6) not null;
+  cust_id         : abap.numc(6);
+  order_date      : abap.dats;
+  sale_year       : abap.numc(4);
+  sale_month      : abap.numc(2);
+  sale_day        : abap.numc(2);
+  payment_mode    : abap.char(10);
+  status          : abap.char(10);
+  gross_amount    : abap.dec(15,2);
+  discount_amount : abap.dec(15,2);
+  tax_amount      : abap.dec(15,2);
+  net_amount      : abap.dec(15,2);
+  salesperson_id  : abap.numc(4);
+
+}
